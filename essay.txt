@@ -1,0 +1,4 @@
+
+Node.js allows JavaScript to run outside the browser.
+
+It provides built-in modules for working with files, folders, and system information.
